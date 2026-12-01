@@ -16,25 +16,25 @@
 	},
 	"type": "module",
 	"devDependencies": {
-		"@elgato/cli": "1.10.3",
+		"@elgato/cli": "1.10.5",
 		"@resvg/resvg-js": "2.6.2",
 		"@rollup/plugin-commonjs": "29.0.3",
 		"@rollup/plugin-json": "6.1.0",
 		"@rollup/plugin-node-resolve": "16.0.3",
 		"@rollup/plugin-terser": "1.0.2",
-		"@tsconfig/node20": "20.1.10",
-		"@types/node": "24.19.2",
+		"@tsconfig/node20": "20.1.11",
+		"@types/node": "24.19.4",
 		"esbuild": "0.28.2",
 		"imagetracerjs": "1.2.6",
-		"oxlint": "1.90.0",
-		"rollup": "4.65.0",
+		"oxlint": "1.95.0",
+		"rollup": "4.68.9",
 		"rollup-plugin-esbuild": "6.2.1",
 		"typescript": "7.0.2",
-		"vitest": "5.0.5"
+		"vitest": "5.1.2"
 	},
 	"dependencies": {
-		"@elgato/streamdeck": "3.0.3",
-		"@elgato/utils": "0.6.1"
+		"@elgato/streamdeck": "3.0.6",
+		"@elgato/utils": "0.7.0"
 	},
 	"overrides": {
 		"zod": "4.6.7"
